@@ -11,6 +11,26 @@ window.CATEGORIES = [
 ];
 
 window.PROJECTS = [
+  /* ---- Réalisations récentes (décembre 2026) ---- */
+  { id: "afribowl-pub", cat: "pub", format: "9:16", duration: "0:45", year: 2026, isNew: true,
+    client: "AFRIBOWL", title: "Tu as faim ? La cuisine béninoise servie au bol",
+    desc: "Spot vertical pour un restaurant béninois : les plats phares (atassi, igname pilée, riz rouge poisson), la livraison à domicile, la commande par appel ou WhatsApp et le paiement Mobile Money. Logo et identité visuelle créés pour l'occasion." },
+  { id: "jomapay-presentation", cat: "marque", format: "9:16", duration: "0:50", year: 2026, isNew: true,
+    client: "JomaPay", title: "Le paiement qui relie",
+    desc: "Présentation d'une solution de paiement digital pour les marchands : intégration au site en deux lignes de code, choix de l'opérateur (MTN MoMo, Moov Money, Celtiis Cash, carte), paiement confirmé et suivi des ventes en temps réel." },
+  { id: "jose-fetes", cat: "pub", format: "9:16", duration: "0:48", year: 2026, isNew: true,
+    client: "Monsieur José", title: "La viande qui fait la fête",
+    desc: "Nouveau spot pour Monsieur José, cette fois pour les baptêmes, mariages et cérémonies : vraies photos de ses plateaux, marinade maison, formules à partir de 5 000 FCFA, livraison et devis gratuit par appel ou WhatsApp." },
+  { id: "miracle-glams", cat: "pub", format: "9:16", duration: "1:18", year: 2026,
+    client: "MIRACLE GLAM'S", title: "Sublimez votre beauté",
+    desc: "Spot pour un salon de beauté à Djèrègbé : maquillage et attaché de foulard, manucure, pédicure et onglerie, coiffure, et formations en maquillage. Cadres en arche et palette prune et rose pour un rendu élégant." },
+  { id: "paykko-pub", cat: "pub", format: "9:16", duration: "0:35", year: 2026,
+    client: "Paykko", title: "Ton argent disparaît ? Change les règles du jeu",
+    desc: "Pub pour une application de tontine digitale : le constat (l'argent qui file, le carnet perdu), l'épargne chaque jour, semaine ou mois, les tontines de groupe et l'appel à télécharger l'application." },
+  { id: "joma-studio-presentation", cat: "marque", format: "9:16", duration: "0:59", year: 2026,
+    client: "Joma Studio", title: "Joma Studio, donnons vie à votre entreprise",
+    desc: "Vidéo de présentation du studio aux nouvelles couleurs : qui nous sommes, les services, la méthode de travail en étapes et les contacts pour demander un devis." },
+
   { id: "ranlan-jose", cat: "pub", format: "9:16", duration: "0:40", year: 2026,
     client: "Ranlan de José", title: "Porc & mouton grillés, chaque week-end",
     desc: "Spot vertical pour un vendeur de brochettes de porc (ranlan) et de mouton, à Cotonou, Porto-Novo et environs. Ambiance braise, vraies photos des grillades, offre pour les cérémonies et numéro de commande bien visible." },

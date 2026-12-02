@@ -128,7 +128,7 @@
   }, { threshold: [0, .6] });
 
   function cardHTML(p, i) {
-    return '<div class="thumb">' +
+    return '<div class="thumb">' + (p.isNew ? '<span class="badge-new mono">Nouveau</span>' : '') +
       '<img loading="lazy" src="' + p.id + '.jpg" alt="' + esc(p.title) + '">' +
       '<video muted loop playsinline preload="none" data-src="' + p.id + '-preview.mp4"></video></div>' +
       '<div class="card-meta"><span class="n">' + pad(i + 1) + '</span><h3>' + esc(p.title) + '</h3>' +
